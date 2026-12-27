@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IHSG &amp; Berita Trending</string>
+    <string name="notif_channel_name">Layanan Ticker Berjalan</string>
+    <string name="notif_channel_desc">Menampilkan notifikasi teks berjalan berita trending dan IHSG di layar.</string>
+</resources>
